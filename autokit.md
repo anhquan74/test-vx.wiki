@@ -1,0 +1,1 @@
+https://vietsmartcar.com/downloads/autokit.apk
